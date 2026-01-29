@@ -18,7 +18,7 @@ Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.27,0:00:00.50,Default,,0,0,0,,today
 Dialogue: 0,0:00:00.50,0:00:03.47,Default,,0,0,0,,I just know it's gonna be a really good day because
-Dialogue: 0,0:00:03.47,0:00:06.10,Default,,0,0,0,,I am gonna {\c&H07E9F8&\u1}start out{\c&HFFFFFF&\u0} by going to Starbucks
+Dialogue: 0,0:00:03.47,0:00:06.10,Default,,0,0,0,,I am gonna {\c&H08C2F8&\u1}start out{\c&HFFFFFF&\u0} by going to Starbucks
 Dialogue: 0,0:00:06.10,0:00:09.13,Default,,0,0,0,,they came out with their new fall drinks yesterday
 Dialogue: 0,0:00:09.13,0:00:10.10,Default,,0,0,0,,I just have to go
 Dialogue: 0,0:00:10.10,0:00:12.20,Default,,0,0,0,,and then I have a few things I need to get done on my
@@ -37,3 +37,4 @@ Dialogue: 0,0:00:31.73,0:00:32.83,Default,,0,0,0,,by Drunk Elephant
 Dialogue: 0,0:00:32.83,0:00:34.43,Default,,0,0,0,,and I actually love them
 Dialogue: 0,0:00:34.43,0:00:36.80,Default,,0,0,0,,I don't really know exactly what the day holds
 Dialogue: 0,0:00:37.30,0:00:38.53,Default,,0,0,0,,but it's more fun that way
+
