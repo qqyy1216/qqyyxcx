@@ -18,7 +18,7 @@ Style: Default,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 Dialogue: 0,0:00:00.27,0:00:00.50,Default,,0,0,0,,今天
 Dialogue: 0,0:00:00.50,0:00:03.47,Default,,0,0,0,,我只知道今天会是个好日子因为
-Dialogue: 0,0:00:03.47,0:00:06.10,Default,,0,0,0,,我打算从去星巴克 {\c&H07E9F8&\u1}开始{\c&HFFFFFF&\u0}
+Dialogue: 0,0:00:03.47,0:00:06.10,Default,,0,0,0,,我打算从去星巴克 {\c&H08C2F8&\u1}开始{\c&HFFFFFF&\u0}
 Dialogue: 0,0:00:06.10,0:00:09.13,Default,,0,0,0,,他们昨天推出了新的秋季饮料
 Dialogue: 0,0:00:09.13,0:00:10.10,Default,,0,0,0,,我只是得走了
 Dialogue: 0,0:00:10.10,0:00:12.20,Default,,0,0,0,,然后我有几件事需要完成
@@ -37,3 +37,4 @@ Dialogue: 0,0:00:31.73,0:00:32.83,Default,,0,0,0,,by醉象
 Dialogue: 0,0:00:32.83,0:00:34.43,Default,,0,0,0,,我真的很喜欢他们
 Dialogue: 0,0:00:34.43,0:00:36.80,Default,,0,0,0,,我真的不知道今天是什么日子
 Dialogue: 0,0:00:37.30,0:00:38.53,Default,,0,0,0,,但那样更有趣
+
